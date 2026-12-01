@@ -1,0 +1,5 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8      # solo para generar las figuras del documento (tools/)
+pytest>=8.0          # pruebas
+bpy>=4.2             # opcional: Blender como módulo de Python (si no se usa Blender instalado)

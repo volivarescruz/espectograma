@@ -1,0 +1,350 @@
+00:15.742  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0265.png'
+Cuadro 265/960 listo
+00:24.759  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0269.png'
+Cuadro 269/960 listo
+00:33.914  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0273.png'
+Cuadro 273/960 listo
+00:42.590  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0277.png'
+Cuadro 277/960 listo
+00:52.193  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0281.png'
+Cuadro 281/960 listo
+01:01.327  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0285.png'
+Cuadro 285/960 listo
+01:11.160  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0289.png'
+Cuadro 289/960 listo
+01:26.812  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0293.png'
+Cuadro 293/960 listo
+01:38.637  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0297.png'
+Cuadro 297/960 listo
+01:47.840  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0301.png'
+Cuadro 301/960 listo
+01:56.682  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0305.png'
+Cuadro 305/960 listo
+02:05.584  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0309.png'
+Cuadro 309/960 listo
+02:14.165  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0313.png'
+Cuadro 313/960 listo
+02:22.578  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0317.png'
+Cuadro 317/960 listo
+02:30.797  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0321.png'
+Cuadro 321/960 listo
+02:39.250  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0325.png'
+Cuadro 325/960 listo
+02:47.932  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0329.png'
+Cuadro 329/960 listo
+02:56.492  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0333.png'
+Cuadro 333/960 listo
+03:05.053  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0337.png'
+Cuadro 337/960 listo
+03:13.563  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0341.png'
+Cuadro 341/960 listo
+03:22.288  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0345.png'
+Cuadro 345/960 listo
+03:30.890  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0349.png'
+Cuadro 349/960 listo
+03:39.868  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0353.png'
+Cuadro 353/960 listo
+03:48.456  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0357.png'
+Cuadro 357/960 listo
+03:57.203  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0361.png'
+Cuadro 361/960 listo
+04:05.775  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0365.png'
+Cuadro 365/960 listo
+04:14.426  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0369.png'
+Cuadro 369/960 listo
+04:23.092  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0373.png'
+Cuadro 373/960 listo
+04:31.566  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0377.png'
+Cuadro 377/960 listo
+04:40.044  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0381.png'
+Cuadro 381/960 listo
+04:48.693  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0385.png'
+Cuadro 385/960 listo
+04:56.980  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0389.png'
+Cuadro 389/960 listo
+05:05.407  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0393.png'
+Cuadro 393/960 listo
+05:14.154  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0397.png'
+Cuadro 397/960 listo
+05:22.448  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0401.png'
+Cuadro 401/960 listo
+05:31.129  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0405.png'
+Cuadro 405/960 listo
+05:39.817  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0409.png'
+Cuadro 409/960 listo
+05:48.331  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0413.png'
+Cuadro 413/960 listo
+05:56.940  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0417.png'
+Cuadro 417/960 listo
+06:05.690  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0421.png'
+Cuadro 421/960 listo
+06:14.034  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0425.png'
+Cuadro 425/960 listo
+06:22.421  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0429.png'
+Cuadro 429/960 listo
+06:30.745  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0433.png'
+Cuadro 433/960 listo
+06:39.075  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0437.png'
+Cuadro 437/960 listo
+06:47.457  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0441.png'
+Cuadro 441/960 listo
+06:56.050  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0445.png'
+Cuadro 445/960 listo
+07:04.484  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0449.png'
+Cuadro 449/960 listo
+07:12.797  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0453.png'
+Cuadro 453/960 listo
+07:20.973  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0457.png'
+Cuadro 457/960 listo
+07:29.488  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0461.png'
+Cuadro 461/960 listo
+07:37.905  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0465.png'
+Cuadro 465/960 listo
+07:46.581  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0469.png'
+Cuadro 469/960 listo
+07:54.886  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0473.png'
+Cuadro 473/960 listo
+08:03.153  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0477.png'
+Cuadro 477/960 listo
+08:11.505  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0481.png'
+Cuadro 481/960 listo
+08:19.895  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0485.png'
+Cuadro 485/960 listo
+08:28.302  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0489.png'
+Cuadro 489/960 listo
+08:36.747  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0493.png'
+Cuadro 493/960 listo
+08:45.083  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0497.png'
+Cuadro 497/960 listo
+08:53.361  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0501.png'
+Cuadro 501/960 listo
+09:01.894  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0505.png'
+Cuadro 505/960 listo
+09:10.193  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0509.png'
+Cuadro 509/960 listo
+09:18.489  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0513.png'
+Cuadro 513/960 listo
+09:27.372  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0517.png'
+Cuadro 517/960 listo
+09:35.651  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0521.png'
+Cuadro 521/960 listo
+09:43.899  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0525.png'
+Cuadro 525/960 listo
+09:52.158  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0529.png'
+Cuadro 529/960 listo
+10:00.395  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0533.png'
+Cuadro 533/960 listo
+10:08.452  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0537.png'
+Cuadro 537/960 listo
+10:16.675  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0541.png'
+Cuadro 541/960 listo
+10:24.851  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0545.png'
+Cuadro 545/960 listo
+10:33.130  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0549.png'
+Cuadro 549/960 listo
+10:41.253  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0553.png'
+Cuadro 553/960 listo
+10:49.599  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0557.png'
+Cuadro 557/960 listo
+10:58.127  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0561.png'
+Cuadro 561/960 listo
+11:06.466  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0565.png'
+Cuadro 565/960 listo
+11:14.887  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0569.png'
+Cuadro 569/960 listo
+11:23.421  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0573.png'
+Cuadro 573/960 listo
+11:31.805  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0577.png'
+Cuadro 577/960 listo
+11:40.155  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0581.png'
+Cuadro 581/960 listo
+11:48.511  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0585.png'
+Cuadro 585/960 listo
+11:56.501  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0589.png'
+Cuadro 589/960 listo
+12:04.467  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0593.png'
+Cuadro 593/960 listo
+12:12.576  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0597.png'
+Cuadro 597/960 listo
+12:20.705  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0601.png'
+Cuadro 601/960 listo
+12:28.769  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0605.png'
+Cuadro 605/960 listo
+12:37.227  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0609.png'
+Cuadro 609/960 listo
+12:45.663  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0613.png'
+Cuadro 613/960 listo
+12:53.613  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0617.png'
+Cuadro 617/960 listo
+13:01.597  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0621.png'
+Cuadro 621/960 listo
+13:10.007  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0625.png'
+Cuadro 625/960 listo
+13:18.001  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0629.png'
+Cuadro 629/960 listo
+13:26.456  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0633.png'
+Cuadro 633/960 listo
+13:34.334  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0637.png'
+Cuadro 637/960 listo
+13:42.048  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0641.png'
+Cuadro 641/960 listo
+13:49.769  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0645.png'
+Cuadro 645/960 listo
+13:57.681  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0649.png'
+Cuadro 649/960 listo
+14:05.790  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0653.png'
+Cuadro 653/960 listo
+14:13.613  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0657.png'
+Cuadro 657/960 listo
+14:21.231  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0661.png'
+Cuadro 661/960 listo
+14:29.017  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0665.png'
+Cuadro 665/960 listo
+14:36.590  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0669.png'
+Cuadro 669/960 listo
+14:44.281  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0673.png'
+Cuadro 673/960 listo
+14:51.933  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0677.png'
+Cuadro 677/960 listo
+14:59.270  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0681.png'
+Cuadro 681/960 listo
+15:06.922  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0685.png'
+Cuadro 685/960 listo
+15:14.612  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0689.png'
+Cuadro 689/960 listo
+15:22.425  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0693.png'
+Cuadro 693/960 listo
+15:30.355  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0697.png'
+Cuadro 697/960 listo
+15:38.229  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0701.png'
+Cuadro 701/960 listo
+15:46.256  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0705.png'
+Cuadro 705/960 listo
+15:54.201  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0709.png'
+Cuadro 709/960 listo
+16:02.023  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0713.png'
+Cuadro 713/960 listo
+16:09.918  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0717.png'
+Cuadro 717/960 listo
+16:17.800  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0721.png'
+Cuadro 721/960 listo
+16:25.748  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0725.png'
+Cuadro 725/960 listo
+16:33.531  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0729.png'
+Cuadro 729/960 listo
+16:41.964  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0733.png'
+Cuadro 733/960 listo
+16:49.941  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0737.png'
+Cuadro 737/960 listo
+16:58.087  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0741.png'
+Cuadro 741/960 listo
+17:06.341  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0745.png'
+Cuadro 745/960 listo
+17:14.182  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0749.png'
+Cuadro 749/960 listo
+17:22.111  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0753.png'
+Cuadro 753/960 listo
+17:30.194  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0757.png'
+Cuadro 757/960 listo
+17:37.955  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0761.png'
+Cuadro 761/960 listo
+17:45.943  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0765.png'
+Cuadro 765/960 listo
+17:53.677  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0769.png'
+Cuadro 769/960 listo
+18:01.485  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0773.png'
+Cuadro 773/960 listo
+18:09.291  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0777.png'
+Cuadro 777/960 listo
+18:17.240  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0781.png'
+Cuadro 781/960 listo
+18:25.345  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0785.png'
+Cuadro 785/960 listo
+18:33.283  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0789.png'
+Cuadro 789/960 listo
+18:41.143  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0793.png'
+Cuadro 793/960 listo
+18:49.262  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0797.png'
+Cuadro 797/960 listo
+18:57.361  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0801.png'
+Cuadro 801/960 listo
+19:05.317  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0805.png'
+Cuadro 805/960 listo
+19:13.397  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0809.png'
+Cuadro 809/960 listo
+19:21.559  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0813.png'
+Cuadro 813/960 listo
+19:29.354  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0817.png'
+Cuadro 817/960 listo
+19:37.287  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0821.png'
+Cuadro 821/960 listo
+19:45.250  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0825.png'
+Cuadro 825/960 listo
+19:53.211  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0829.png'
+Cuadro 829/960 listo
+20:01.004  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0833.png'
+Cuadro 833/960 listo
+20:08.862  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0837.png'
+Cuadro 837/960 listo
+20:16.740  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0841.png'
+Cuadro 841/960 listo
+20:24.538  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0845.png'
+Cuadro 845/960 listo
+20:32.490  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0849.png'
+Cuadro 849/960 listo
+20:40.418  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0853.png'
+Cuadro 853/960 listo
+20:48.594  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0857.png'
+Cuadro 857/960 listo
+20:56.447  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0861.png'
+Cuadro 861/960 listo
+21:04.246  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0865.png'
+Cuadro 865/960 listo
+21:11.993  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0869.png'
+Cuadro 869/960 listo
+21:19.764  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0873.png'
+Cuadro 873/960 listo
+21:27.293  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0877.png'
+Cuadro 877/960 listo
+21:34.906  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0881.png'
+Cuadro 881/960 listo
+21:42.739  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0885.png'
+Cuadro 885/960 listo
+21:50.650  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0889.png'
+Cuadro 889/960 listo
+21:58.402  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0893.png'
+Cuadro 893/960 listo
+22:06.088  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0897.png'
+Cuadro 897/960 listo
+22:13.602  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0901.png'
+Cuadro 901/960 listo
+22:21.291  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0905.png'
+Cuadro 905/960 listo
+22:29.103  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0909.png'
+Cuadro 909/960 listo
+22:36.901  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0913.png'
+Cuadro 913/960 listo
+22:44.291  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0917.png'
+Cuadro 917/960 listo
+22:51.978  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0921.png'
+Cuadro 921/960 listo
+22:59.518  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0925.png'
+Cuadro 925/960 listo
+23:06.801  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0929.png'
+Cuadro 929/960 listo
+23:14.005  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0933.png'
+Cuadro 933/960 listo
+23:21.443  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0937.png'
+Cuadro 937/960 listo
+23:28.908  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0941.png'
+Cuadro 941/960 listo
+23:36.240  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0945.png'
+Cuadro 945/960 listo
+23:43.573  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0949.png'
+Cuadro 949/960 listo
+23:50.910  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0953.png'
+Cuadro 953/960 listo
+23:58.140  render           | Saved: '/home/claude/paisaje-espectrograma/output/frames/frame_0957.png'
+Cuadro 957/960 listo
+Duración por columna: 0.167 s
+TOTAL2=1456
